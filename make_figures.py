@@ -231,16 +231,16 @@ def storyboard():
     h = 5.75
     fig, ax = canvas(
         W_STD, h,
-        "Commuter Journey Storyboard: Tobo's Ride to Plaza Libertad",
+        "Commuter Journey Storyboard: Iman's Ride to Plaza Libertad",
         "End-to-end hands-free trip from boarding through staged Para Alert and family arrival text",
     )
     W, H = 2.08, 1.92
     caps = [
-        "1  Tobo waits at an Iloilo\njeepney terminal, bound for\nPlaza Libertad.",
+        "1  Iman waits at an Iloilo\njeepney terminal, bound for\nPlaza Libertad.",
         "2  He selects Plaza Libertad\nand hears which route to\nboard.",
         "3  Mid-ride: \"Where am I?\"\nParaPal announces nearby\nlandmarks and time left.",
         "4  Speed-aware alert:\n\"Plaza Libertad in 200 m...\nSay para now.\"",
-        "5  Tobo calls \"Para!\" and\nthe jeepney pulls into\nthe loading bay.",
+        "5  Iman calls \"Para!\" and\nthe jeepney pulls into\nthe loading bay.",
         "6  He alights safely; his\nsister receives an arrival\ntext via Companion.",
     ]
     for i in range(6):
@@ -259,7 +259,7 @@ def storyboard():
         elif i == 1:
             person(ax, cx, base, 1.28)
             bubble(ax, x0 + 0.54, y0 + 1.92, 1.44, 0.36, "\"ParaPal, Plaza\nLibertad.\"", fc=BLUE_L, ec=NAVY)
-            bubble(ax, x0 + 0.54, y0 + 1.42, 1.44, 0.40, "\"Board a jeepney bound\nfor Plaza Libertad.\"", fc="white", ec=INK2)
+            bubble(ax, x0 + 0.54, y0 + 1.42, 1.44, 0.40, "\"Board a Route 5 jeepney\nto Plaza Libertad.\"", fc="white", ec=INK2)
         elif i == 2:
             jeep(ax, x0 + 0.30, base, 1.54, BLUE)
             ax.add_patch(Circle((x0 + 0.78, base + 0.38), 0.07, fc="#f2c9a0", ec=INK, lw=0.8, zorder=5))
@@ -276,7 +276,7 @@ def storyboard():
             jeep(ax, x0 + 1.08, base, 0.90, BLUE)
             person(ax, cx - 0.04, base, 1.28)
             box(ax, x0 + 0.62, y0 + 1.52, 0.64, 0.72, "white", ec=INK, r=0.05, lw=1.2, z=6)
-            ax.text(x0 + 0.94, y0 + 1.88, "Tobo has\narrived at\nPlaza\nLibertad", fontsize=5.4, ha="center", va="center", zorder=7, linespacing=1.2)
+            ax.text(x0 + 0.94, y0 + 1.88, "Iman has\narrived at\nPlaza\nLibertad", fontsize=5.4, ha="center", va="center", zorder=7, linespacing=1.2)
             ax.text(x0 + 1.66, y0 + 1.88, "SMS to\nhis sister", fontsize=6.3, ha="center", va="center", color=INK2, zorder=7)
         ax.text(
             x0 + 0.10, y0 + 2.40, str(i + 1), fontsize=7.0, fontweight="bold", color="white",
